@@ -36,6 +36,7 @@ export default function App() {
 
     setLoading(true);
     setError("");
+    setResult(null);
 
     try {
       const data = await summarizeNotes(notes.trim());
